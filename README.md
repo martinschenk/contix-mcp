@@ -164,3 +164,11 @@ Both servers are in the [Official MCP Registry](https://registry.modelcontextpro
 martin@contix.es · [Privacy](https://contix.es/legal/privacidad/) · [Terms](https://contix.es/legal/terminos/)
 
 contix is software that issues invoices, not a tax advisory service. Results are what you enter, computed; what is correct for your case you decide with your gestoría.
+
+## Example: from zero to an invoice PDF
+
+`examples/quickstart.py` (Python 3.8+, standard library only) creates a sandbox account with one call, then a customer and an invoice, issues it and saves `factura.pdf`. Nothing reaches the AEAT or email; the sandbox account expires after 30 days.
+
+    python3 examples/quickstart.py
+
+Docs: https://contix.es/api/#prueba
