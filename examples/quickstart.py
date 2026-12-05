@@ -40,7 +40,7 @@ print(f"1. cuenta {cuenta['tenant_id']} creada, caduca {cuenta['expires_at'][:10
 # 2. Cliente
 cliente = llamar("POST", "/customers", clave, {
     "contact_name": "Empresa Ejemplo SL", "company_name": "Empresa Ejemplo SL",
-    "country": "ES", "nif": "B84645654", "email": "facturas@ejemplo.es",
+    "country": "ES", "nif": "B52601812", "email": "facturas@ejemplo.es",
 })
 print(f"2. cliente {cliente['id']}")
 
